@@ -1,0 +1,52 @@
+
+.App {
+  text-align: center;   
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  padding: 10px;
+  cursor: pointer;
+  background-color: #f4f4f4;
+}
+
+li:hover {
+  background-color: #0596da;
+  /* color: white; */
+}
+
+li.selected {
+
+  background-color: #0596da;
+  color: #fff;
+
+}
+
+.button {
+  background-color: #0dbc72;
+  border-radius: 20px;
+  width: 20%;
+  cursor: pointer;
+}
+
+.button-disable {
+  border-radius: 20px;
+  width: 20%;
+  cursor: not-allowed;
+}
+
+.score {
+  text-align: center;
+  margin-top: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 500;
+   background-color: lightblue;
+}
